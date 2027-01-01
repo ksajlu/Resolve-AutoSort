@@ -2,7 +2,7 @@
 
 Automated media organizer for **DaVinci Resolve** projects (`.drp`, `.otio`, `.xml`, `.fcpxml`) by **Ksajlu** (`@ksajlu.avi`).
 
-Resolve AutoSort scans your project files without needing to open DaVinci Resolve, detects referenced media assets, image sequences, and project fonts, flags pre-transfer risks, verifies files with **BLAKE2b**, and copies or moves everything into a clean folder structure—optionally packing the result into a `.ZIP` archive and generating reports.
+Resolve AutoSort scans your project files without needing to open DaVinci Resolve, detects referenced media assets, image sequences, and project fonts, flags pre-transfer risks, verifies files with **BLAKE2b**, and copies or moves everything into a clean folder structure-optionally packing the result into a `.ZIP` archive and generating reports.
 
 <p align="center">
  <img width="746" height="853" alt="Resolve_AutoSort_v6 1_showcase" src="https://github.com/user-attachments/assets/805c6722-a085-41fe-bdf2-39c850427527" />
