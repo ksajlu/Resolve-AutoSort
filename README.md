@@ -37,7 +37,7 @@ Resolve AutoSort scans your project files without needing to open DaVinci Resolv
 
 ## License & Usage
 
-Copyright © 2026 **Ksajlu** (`@ksajlu.avi`). All rights reserved.
+Copyright © 2027 **Ksajlu** (`@ksajlu.avi`). All rights reserved.
 
 Resolve AutoSort is free for personal and commercial use. Unauthorized redistribution, re-uploading, resale (including bundling in paid packs), reverse engineering, or decompilation without the author's explicit permission is strictly prohibited.
 
